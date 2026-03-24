@@ -96,6 +96,3 @@ pip install -r requirements-dev.txt
 pytest tests/ -v
 ```
 
----
-
-Carmit Haas | DevOps Engineer & Lead Instructor
